@@ -5,3 +5,6 @@ scheduler: src/main.cpp src/scheduler.cpp include/scheduler.h
 
 clean:
 	rm -f scheduler
+
+test: scheduler
+	bash tests/run_tests.sh
